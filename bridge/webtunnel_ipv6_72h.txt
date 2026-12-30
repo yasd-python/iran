@@ -4,4 +4,5 @@ webtunnel [2001:db8:2ce3:75bd:2da:f69f:d97a:7874]:443 CFB5DD5A5CC4AAB0435C1C5B27
 webtunnel [2001:db8:4e0:fc0e:c381:ed8c:7ddf:3433]:443 7F8A03A9D34FAF642D9480CA506C5701989C8EAC url=https://bridge.hxflife.xyz/07a6bf67ce2030e0582dcbce9b2f5c9c ver=0.0.6
 webtunnel [2001:db8:63b4:6bd7:a357:7858:898e:718c]:443 059AEB126918A33B8246E8136D565FF57753D5CF url=https://alwaysnewbie.eu.org/homesweethome ver=0.0.7
 webtunnel [2001:db8:820:c572:6713:8182:bd67:50d4]:443 DBAF29870B59CDDF571CC1B8669F56BEFA013CE7 url=https://r56rqf.randomcdn.lol/SncCcpQf6Ro9gvzeYh6YVHyX ver=0.0.7
+webtunnel [2001:db8:e4ed:896c:b394:b600:875a:b4cd]:443 E2D2B2DEC967F4183969249FB26270F31C5C6D00 url=https://zugsa3.randomcdn.lol/KA0ETJSR8ZObcxJMCAwgblsW ver=0.0.7
 webtunnel [2001:db8:fbfa:48b4:5520:53e6:24b4:eca0]:443 93807A85521915D7D2BA17725C08AC39035D1741 url=https://web.localenby.is/HmlgNcBbNgRJw862bJVxZRes ver=0.0.7
